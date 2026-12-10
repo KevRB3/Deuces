@@ -1,0 +1,14 @@
+# Interactive Brokers Python starter kit
+# Versions verified on PyPI on 2026-12-10.
+
+# Recommended high-level library (successor to ib_insync). Python >= 3.10.
+ib_async==3.1.0
+
+# IB's own native client code. IBKR officially distributes it as a zip from
+# https://interactivebrokers.github.io/ (then `pip install .` from
+# IBJts/source/pythonclient). `ibapi-latest` is a community repackaging of that
+# same code on PyPI; it is NOT published by IBKR. Do not use the plain `ibapi`
+# package on PyPI: it is frozen at 9.81 (2019) and too old for current TWS.
+ibapi-latest==10.53.1
+
+pandas>=2.0
